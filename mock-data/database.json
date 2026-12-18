@@ -1,0 +1,1122 @@
+{
+  "synthetic": true,
+  "workspaces": [
+    {
+      "id": "harbor",
+      "name": "Harbor Dental"
+    },
+    {
+      "id": "northstar",
+      "name": "Northstar Studio"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "c1",
+      "workspaceId": "harbor",
+      "firstName": "Jordan",
+      "lastName": "Reed",
+      "primaryEmail": "demo1@example.com"
+    },
+    {
+      "id": "c2",
+      "workspaceId": "harbor",
+      "firstName": "Taylor",
+      "lastName": "Reed",
+      "primaryEmail": "demo2@example.com"
+    },
+    {
+      "id": "c3",
+      "workspaceId": "harbor",
+      "firstName": "Casey",
+      "lastName": "Reed",
+      "primaryEmail": "demo3@example.com"
+    },
+    {
+      "id": "c4",
+      "workspaceId": "harbor",
+      "firstName": "Riley",
+      "lastName": "Reed",
+      "primaryEmail": "demo4@example.com"
+    },
+    {
+      "id": "c5",
+      "workspaceId": "harbor",
+      "firstName": "Morgan",
+      "lastName": "Reed",
+      "primaryEmail": "demo5@example.com"
+    },
+    {
+      "id": "c6",
+      "workspaceId": "harbor",
+      "firstName": "Avery",
+      "lastName": "Reed",
+      "primaryEmail": "demo6@example.com"
+    },
+    {
+      "id": "c7",
+      "workspaceId": "harbor",
+      "firstName": "Jamie",
+      "lastName": "Reed",
+      "primaryEmail": "demo7@example.com"
+    },
+    {
+      "id": "c8",
+      "workspaceId": "harbor",
+      "firstName": "Alex",
+      "lastName": "Reed",
+      "primaryEmail": "demo8@example.com"
+    },
+    {
+      "id": "c9",
+      "workspaceId": "harbor",
+      "firstName": "Jordan",
+      "lastName": "Park",
+      "primaryEmail": "demo9@example.com"
+    },
+    {
+      "id": "c10",
+      "workspaceId": "harbor",
+      "firstName": "Taylor",
+      "lastName": "Park",
+      "primaryEmail": "demo10@example.com"
+    },
+    {
+      "id": "c11",
+      "workspaceId": "harbor",
+      "firstName": "Casey",
+      "lastName": "Park",
+      "primaryEmail": "demo11@example.com"
+    },
+    {
+      "id": "c12",
+      "workspaceId": "harbor",
+      "firstName": "Riley",
+      "lastName": "Park",
+      "primaryEmail": "demo12@example.com"
+    },
+    {
+      "id": "c13",
+      "workspaceId": "harbor",
+      "firstName": "Morgan",
+      "lastName": "Park",
+      "primaryEmail": "demo13@example.com"
+    },
+    {
+      "id": "c14",
+      "workspaceId": "harbor",
+      "firstName": "Avery",
+      "lastName": "Park",
+      "primaryEmail": "demo14@example.com"
+    },
+    {
+      "id": "c15",
+      "workspaceId": "harbor",
+      "firstName": "Jamie",
+      "lastName": "Park",
+      "primaryEmail": "demo15@example.com"
+    },
+    {
+      "id": "c16",
+      "workspaceId": "harbor",
+      "firstName": "Alex",
+      "lastName": "Park",
+      "primaryEmail": "demo16@example.com"
+    },
+    {
+      "id": "c17",
+      "workspaceId": "harbor",
+      "firstName": "Jordan",
+      "lastName": "Lee",
+      "primaryEmail": "demo17@example.com"
+    },
+    {
+      "id": "c18",
+      "workspaceId": "harbor",
+      "firstName": "Taylor",
+      "lastName": "Lee",
+      "primaryEmail": "demo18@example.com"
+    },
+    {
+      "id": "c19",
+      "workspaceId": "harbor",
+      "firstName": "Casey",
+      "lastName": "Lee",
+      "primaryEmail": "demo19@example.com"
+    },
+    {
+      "id": "c20",
+      "workspaceId": "harbor",
+      "firstName": "Riley",
+      "lastName": "Lee",
+      "primaryEmail": "demo20@example.com"
+    },
+    {
+      "id": "c21",
+      "workspaceId": "harbor",
+      "firstName": "Morgan",
+      "lastName": "Lee",
+      "primaryEmail": "demo21@example.com"
+    },
+    {
+      "id": "c22",
+      "workspaceId": "harbor",
+      "firstName": "Avery",
+      "lastName": "Lee",
+      "primaryEmail": "demo22@example.com"
+    },
+    {
+      "id": "c23",
+      "workspaceId": "harbor",
+      "firstName": "Jamie",
+      "lastName": "Lee",
+      "primaryEmail": "demo23@example.com"
+    },
+    {
+      "id": "c24",
+      "workspaceId": "harbor",
+      "firstName": "Alex",
+      "lastName": "Lee",
+      "primaryEmail": "demo24@example.com"
+    },
+    {
+      "id": "c25",
+      "workspaceId": "harbor",
+      "firstName": "Jordan",
+      "lastName": "Brooks",
+      "primaryEmail": "demo25@example.com"
+    },
+    {
+      "id": "c26",
+      "workspaceId": "harbor",
+      "firstName": "Taylor",
+      "lastName": "Brooks",
+      "primaryEmail": "demo26@example.com"
+    },
+    {
+      "id": "c27",
+      "workspaceId": "harbor",
+      "firstName": "Casey",
+      "lastName": "Brooks",
+      "primaryEmail": "demo27@example.com"
+    },
+    {
+      "id": "c28",
+      "workspaceId": "harbor",
+      "firstName": "Riley",
+      "lastName": "Brooks",
+      "primaryEmail": "demo28@example.com"
+    },
+    {
+      "id": "c29",
+      "workspaceId": "harbor",
+      "firstName": "Morgan",
+      "lastName": "Brooks",
+      "primaryEmail": "demo29@example.com"
+    },
+    {
+      "id": "c30",
+      "workspaceId": "harbor",
+      "firstName": "Avery",
+      "lastName": "Brooks",
+      "primaryEmail": "demo30@example.com"
+    },
+    {
+      "id": "c31",
+      "workspaceId": "harbor",
+      "firstName": "Jamie",
+      "lastName": "Brooks",
+      "primaryEmail": "demo31@example.com"
+    },
+    {
+      "id": "c32",
+      "workspaceId": "harbor",
+      "firstName": "Alex",
+      "lastName": "Brooks",
+      "primaryEmail": "demo32@example.com"
+    },
+    {
+      "id": "c33",
+      "workspaceId": "harbor",
+      "firstName": "Jordan",
+      "lastName": "Hayes",
+      "primaryEmail": "demo33@example.com"
+    },
+    {
+      "id": "c34",
+      "workspaceId": "harbor",
+      "firstName": "Taylor",
+      "lastName": "Hayes",
+      "primaryEmail": "demo34@example.com"
+    },
+    {
+      "id": "c35",
+      "workspaceId": "harbor",
+      "firstName": "Casey",
+      "lastName": "Hayes",
+      "primaryEmail": "demo35@example.com"
+    },
+    {
+      "id": "c36",
+      "workspaceId": "harbor",
+      "firstName": "Riley",
+      "lastName": "Hayes",
+      "primaryEmail": "demo36@example.com"
+    },
+    {
+      "id": "c37",
+      "workspaceId": "northstar",
+      "firstName": "Morgan",
+      "lastName": "Hayes",
+      "primaryEmail": "demo37@example.com"
+    },
+    {
+      "id": "c38",
+      "workspaceId": "northstar",
+      "firstName": "Avery",
+      "lastName": "Hayes",
+      "primaryEmail": "demo38@example.com"
+    },
+    {
+      "id": "c39",
+      "workspaceId": "northstar",
+      "firstName": "Jamie",
+      "lastName": "Hayes",
+      "primaryEmail": "demo39@example.com"
+    },
+    {
+      "id": "c40",
+      "workspaceId": "northstar",
+      "firstName": "Alex",
+      "lastName": "Hayes",
+      "primaryEmail": "demo40@example.com"
+    },
+    {
+      "id": "c41",
+      "workspaceId": "northstar",
+      "firstName": "Jordan",
+      "lastName": "Stone",
+      "primaryEmail": "demo41@example.com"
+    },
+    {
+      "id": "c42",
+      "workspaceId": "northstar",
+      "firstName": "Taylor",
+      "lastName": "Stone",
+      "primaryEmail": "demo42@example.com"
+    },
+    {
+      "id": "c43",
+      "workspaceId": "northstar",
+      "firstName": "Casey",
+      "lastName": "Stone",
+      "primaryEmail": "demo43@example.com"
+    },
+    {
+      "id": "c44",
+      "workspaceId": "northstar",
+      "firstName": "Riley",
+      "lastName": "Stone",
+      "primaryEmail": "demo44@example.com"
+    },
+    {
+      "id": "c45",
+      "workspaceId": "northstar",
+      "firstName": "Morgan",
+      "lastName": "Stone",
+      "primaryEmail": "demo45@example.com"
+    },
+    {
+      "id": "c46",
+      "workspaceId": "northstar",
+      "firstName": "Avery",
+      "lastName": "Stone",
+      "primaryEmail": "demo46@example.com"
+    },
+    {
+      "id": "c47",
+      "workspaceId": "northstar",
+      "firstName": "Jamie",
+      "lastName": "Stone",
+      "primaryEmail": "demo47@example.com"
+    },
+    {
+      "id": "c48",
+      "workspaceId": "northstar",
+      "firstName": "Alex",
+      "lastName": "Stone",
+      "primaryEmail": "demo48@example.com"
+    }
+  ],
+  "leads": [
+    {
+      "id": "l1",
+      "contactId": "c1",
+      "workspaceId": "harbor",
+      "status": "NEW",
+      "priority": "HIGH",
+      "source": "WEBSITE",
+      "serviceInterest": "Consultation",
+      "createdAt": "2026-12-18T09:00:00Z"
+    },
+    {
+      "id": "l2",
+      "contactId": "c2",
+      "workspaceId": "harbor",
+      "status": "CONTACTING",
+      "priority": "NORMAL",
+      "source": "MANUAL",
+      "serviceInterest": "Routine visit",
+      "createdAt": "2026-12-17T09:00:00Z"
+    },
+    {
+      "id": "l3",
+      "contactId": "c3",
+      "workspaceId": "harbor",
+      "status": "CONTACTED",
+      "priority": "NORMAL",
+      "source": "GOOGLE_SHEETS",
+      "serviceInterest": "Assessment",
+      "createdAt": "2026-12-16T09:00:00Z"
+    },
+    {
+      "id": "l4",
+      "contactId": "c4",
+      "workspaceId": "harbor",
+      "status": "QUALIFIED",
+      "priority": "NORMAL",
+      "source": "WEBSITE",
+      "serviceInterest": "Consultation",
+      "createdAt": "2026-12-15T09:00:00Z"
+    },
+    {
+      "id": "l5",
+      "contactId": "c5",
+      "workspaceId": "harbor",
+      "status": "BOOKED",
+      "priority": "HIGH",
+      "source": "MANUAL",
+      "serviceInterest": "Routine visit",
+      "createdAt": "2026-12-14T09:00:00Z"
+    },
+    {
+      "id": "l6",
+      "contactId": "c6",
+      "workspaceId": "harbor",
+      "status": "NEW",
+      "priority": "NORMAL",
+      "source": "GOOGLE_SHEETS",
+      "serviceInterest": "Assessment",
+      "createdAt": "2026-12-13T09:00:00Z"
+    },
+    {
+      "id": "l7",
+      "contactId": "c7",
+      "workspaceId": "harbor",
+      "status": "CONTACTING",
+      "priority": "NORMAL",
+      "source": "WEBSITE",
+      "serviceInterest": "Consultation",
+      "createdAt": "2026-12-12T09:00:00Z"
+    },
+    {
+      "id": "l8",
+      "contactId": "c8",
+      "workspaceId": "harbor",
+      "status": "CONTACTED",
+      "priority": "NORMAL",
+      "source": "MANUAL",
+      "serviceInterest": "Routine visit",
+      "createdAt": "2026-12-11T09:00:00Z"
+    },
+    {
+      "id": "l9",
+      "contactId": "c9",
+      "workspaceId": "harbor",
+      "status": "QUALIFIED",
+      "priority": "HIGH",
+      "source": "GOOGLE_SHEETS",
+      "serviceInterest": "Assessment",
+      "createdAt": "2026-12-10T09:00:00Z"
+    },
+    {
+      "id": "l10",
+      "contactId": "c10",
+      "workspaceId": "harbor",
+      "status": "BOOKED",
+      "priority": "NORMAL",
+      "source": "WEBSITE",
+      "serviceInterest": "Consultation",
+      "createdAt": "2026-12-09T09:00:00Z"
+    },
+    {
+      "id": "l11",
+      "contactId": "c11",
+      "workspaceId": "harbor",
+      "status": "NEW",
+      "priority": "NORMAL",
+      "source": "MANUAL",
+      "serviceInterest": "Routine visit",
+      "createdAt": "2026-12-08T09:00:00Z"
+    },
+    {
+      "id": "l12",
+      "contactId": "c12",
+      "workspaceId": "harbor",
+      "status": "CONTACTING",
+      "priority": "NORMAL",
+      "source": "GOOGLE_SHEETS",
+      "serviceInterest": "Assessment",
+      "createdAt": "2026-12-07T09:00:00Z"
+    },
+    {
+      "id": "l13",
+      "contactId": "c13",
+      "workspaceId": "harbor",
+      "status": "CONTACTED",
+      "priority": "HIGH",
+      "source": "WEBSITE",
+      "serviceInterest": "Consultation",
+      "createdAt": "2026-12-18T09:00:00Z"
+    },
+    {
+      "id": "l14",
+      "contactId": "c14",
+      "workspaceId": "harbor",
+      "status": "QUALIFIED",
+      "priority": "NORMAL",
+      "source": "MANUAL",
+      "serviceInterest": "Routine visit",
+      "createdAt": "2026-12-17T09:00:00Z"
+    },
+    {
+      "id": "l15",
+      "contactId": "c15",
+      "workspaceId": "harbor",
+      "status": "BOOKED",
+      "priority": "NORMAL",
+      "source": "GOOGLE_SHEETS",
+      "serviceInterest": "Assessment",
+      "createdAt": "2026-12-16T09:00:00Z"
+    },
+    {
+      "id": "l16",
+      "contactId": "c16",
+      "workspaceId": "harbor",
+      "status": "NEW",
+      "priority": "NORMAL",
+      "source": "WEBSITE",
+      "serviceInterest": "Consultation",
+      "createdAt": "2026-12-15T09:00:00Z"
+    },
+    {
+      "id": "l17",
+      "contactId": "c17",
+      "workspaceId": "harbor",
+      "status": "CONTACTING",
+      "priority": "HIGH",
+      "source": "MANUAL",
+      "serviceInterest": "Routine visit",
+      "createdAt": "2026-12-14T09:00:00Z"
+    },
+    {
+      "id": "l18",
+      "contactId": "c18",
+      "workspaceId": "harbor",
+      "status": "CONTACTED",
+      "priority": "NORMAL",
+      "source": "GOOGLE_SHEETS",
+      "serviceInterest": "Assessment",
+      "createdAt": "2026-12-13T09:00:00Z"
+    },
+    {
+      "id": "l19",
+      "contactId": "c19",
+      "workspaceId": "harbor",
+      "status": "QUALIFIED",
+      "priority": "NORMAL",
+      "source": "WEBSITE",
+      "serviceInterest": "Consultation",
+      "createdAt": "2026-12-12T09:00:00Z"
+    },
+    {
+      "id": "l20",
+      "contactId": "c20",
+      "workspaceId": "harbor",
+      "status": "BOOKED",
+      "priority": "NORMAL",
+      "source": "MANUAL",
+      "serviceInterest": "Routine visit",
+      "createdAt": "2026-12-11T09:00:00Z"
+    },
+    {
+      "id": "l21",
+      "contactId": "c21",
+      "workspaceId": "harbor",
+      "status": "NEW",
+      "priority": "HIGH",
+      "source": "GOOGLE_SHEETS",
+      "serviceInterest": "Assessment",
+      "createdAt": "2026-12-10T09:00:00Z"
+    },
+    {
+      "id": "l22",
+      "contactId": "c22",
+      "workspaceId": "harbor",
+      "status": "CONTACTING",
+      "priority": "NORMAL",
+      "source": "WEBSITE",
+      "serviceInterest": "Consultation",
+      "createdAt": "2026-12-09T09:00:00Z"
+    },
+    {
+      "id": "l23",
+      "contactId": "c23",
+      "workspaceId": "harbor",
+      "status": "CONTACTED",
+      "priority": "NORMAL",
+      "source": "MANUAL",
+      "serviceInterest": "Routine visit",
+      "createdAt": "2026-12-08T09:00:00Z"
+    },
+    {
+      "id": "l24",
+      "contactId": "c24",
+      "workspaceId": "harbor",
+      "status": "QUALIFIED",
+      "priority": "NORMAL",
+      "source": "GOOGLE_SHEETS",
+      "serviceInterest": "Assessment",
+      "createdAt": "2026-12-07T09:00:00Z"
+    },
+    {
+      "id": "l25",
+      "contactId": "c25",
+      "workspaceId": "harbor",
+      "status": "BOOKED",
+      "priority": "HIGH",
+      "source": "WEBSITE",
+      "serviceInterest": "Consultation",
+      "createdAt": "2026-12-18T09:00:00Z"
+    },
+    {
+      "id": "l26",
+      "contactId": "c26",
+      "workspaceId": "harbor",
+      "status": "NEW",
+      "priority": "NORMAL",
+      "source": "MANUAL",
+      "serviceInterest": "Routine visit",
+      "createdAt": "2026-12-17T09:00:00Z"
+    },
+    {
+      "id": "l27",
+      "contactId": "c27",
+      "workspaceId": "harbor",
+      "status": "CONTACTING",
+      "priority": "NORMAL",
+      "source": "GOOGLE_SHEETS",
+      "serviceInterest": "Assessment",
+      "createdAt": "2026-12-16T09:00:00Z"
+    },
+    {
+      "id": "l28",
+      "contactId": "c28",
+      "workspaceId": "harbor",
+      "status": "CONTACTED",
+      "priority": "NORMAL",
+      "source": "WEBSITE",
+      "serviceInterest": "Consultation",
+      "createdAt": "2026-12-15T09:00:00Z"
+    },
+    {
+      "id": "l29",
+      "contactId": "c29",
+      "workspaceId": "harbor",
+      "status": "QUALIFIED",
+      "priority": "HIGH",
+      "source": "MANUAL",
+      "serviceInterest": "Routine visit",
+      "createdAt": "2026-12-14T09:00:00Z"
+    },
+    {
+      "id": "l30",
+      "contactId": "c30",
+      "workspaceId": "harbor",
+      "status": "BOOKED",
+      "priority": "NORMAL",
+      "source": "GOOGLE_SHEETS",
+      "serviceInterest": "Assessment",
+      "createdAt": "2026-12-13T09:00:00Z"
+    }
+  ],
+  "patients": [
+    {
+      "id": "p1",
+      "contactId": "c21",
+      "workspaceId": "harbor",
+      "establishmentStatus": "ESTABLISHED",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "p2",
+      "contactId": "c22",
+      "workspaceId": "harbor",
+      "establishmentStatus": "ESTABLISHED",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "p3",
+      "contactId": "c23",
+      "workspaceId": "harbor",
+      "establishmentStatus": "ESTABLISHED",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "p4",
+      "contactId": "c24",
+      "workspaceId": "harbor",
+      "establishmentStatus": "ESTABLISHED",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "p5",
+      "contactId": "c25",
+      "workspaceId": "harbor",
+      "establishmentStatus": "ESTABLISHED",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "p6",
+      "contactId": "c26",
+      "workspaceId": "harbor",
+      "establishmentStatus": "ESTABLISHED",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "p7",
+      "contactId": "c27",
+      "workspaceId": "harbor",
+      "establishmentStatus": "ESTABLISHED",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "p8",
+      "contactId": "c28",
+      "workspaceId": "harbor",
+      "establishmentStatus": "ESTABLISHED",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "p9",
+      "contactId": "c29",
+      "workspaceId": "harbor",
+      "establishmentStatus": "ESTABLISHED",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "p10",
+      "contactId": "c30",
+      "workspaceId": "harbor",
+      "establishmentStatus": "ESTABLISHED",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "p11",
+      "contactId": "c31",
+      "workspaceId": "harbor",
+      "establishmentStatus": "ESTABLISHED",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "p12",
+      "contactId": "c32",
+      "workspaceId": "harbor",
+      "establishmentStatus": "ESTABLISHED",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "p13",
+      "contactId": "c33",
+      "workspaceId": "harbor",
+      "establishmentStatus": "ESTABLISHED",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "p14",
+      "contactId": "c34",
+      "workspaceId": "harbor",
+      "establishmentStatus": "ESTABLISHED",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "p15",
+      "contactId": "c35",
+      "workspaceId": "harbor",
+      "establishmentStatus": "ESTABLISHED",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "p16",
+      "contactId": "c36",
+      "workspaceId": "harbor",
+      "establishmentStatus": "ESTABLISHED",
+      "status": "ACTIVE"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "a1",
+      "contactId": "c15",
+      "workspaceId": "harbor",
+      "patientId": null,
+      "serviceId": "s1",
+      "doctorId": "d1",
+      "startAt": "2026-12-18T09:00:00Z",
+      "crmVerificationStatus": "PENDING_CONFIRMATION",
+      "reservationAuthority": "carodoc"
+    },
+    {
+      "id": "a2",
+      "contactId": "c16",
+      "workspaceId": "harbor",
+      "patientId": null,
+      "serviceId": "s2",
+      "doctorId": "d2",
+      "startAt": "2026-12-19T10:00:00Z",
+      "crmVerificationStatus": "PENDING_CONFIRMATION",
+      "reservationAuthority": "amelia"
+    },
+    {
+      "id": "a3",
+      "contactId": "c17",
+      "workspaceId": "harbor",
+      "patientId": null,
+      "serviceId": "s3",
+      "doctorId": "d3",
+      "startAt": "2026-12-20T11:00:00Z",
+      "crmVerificationStatus": "PENDING_CONFIRMATION",
+      "reservationAuthority": "carodoc"
+    },
+    {
+      "id": "a4",
+      "contactId": "c18",
+      "workspaceId": "harbor",
+      "patientId": null,
+      "serviceId": "s1",
+      "doctorId": "d1",
+      "startAt": "2026-12-21T12:00:00Z",
+      "crmVerificationStatus": "PENDING_CONFIRMATION",
+      "reservationAuthority": "amelia"
+    },
+    {
+      "id": "a5",
+      "contactId": "c19",
+      "workspaceId": "harbor",
+      "patientId": null,
+      "serviceId": "s2",
+      "doctorId": "d2",
+      "startAt": "2026-12-22T13:00:00Z",
+      "crmVerificationStatus": "PENDING_CONFIRMATION",
+      "reservationAuthority": "carodoc"
+    },
+    {
+      "id": "a6",
+      "contactId": "c20",
+      "workspaceId": "harbor",
+      "patientId": null,
+      "serviceId": "s3",
+      "doctorId": "d3",
+      "startAt": "2026-12-18T14:00:00Z",
+      "crmVerificationStatus": "PENDING_CONFIRMATION",
+      "reservationAuthority": "amelia"
+    },
+    {
+      "id": "a7",
+      "contactId": "c21",
+      "workspaceId": "harbor",
+      "patientId": "p1",
+      "serviceId": "s1",
+      "doctorId": "d1",
+      "startAt": "2026-12-19T15:00:00Z",
+      "crmVerificationStatus": "CONFIRMED",
+      "reservationAuthority": "carodoc"
+    },
+    {
+      "id": "a8",
+      "contactId": "c22",
+      "workspaceId": "harbor",
+      "patientId": "p2",
+      "serviceId": "s2",
+      "doctorId": "d2",
+      "startAt": "2026-12-20T16:00:00Z",
+      "crmVerificationStatus": "CONFIRMED",
+      "reservationAuthority": "amelia"
+    },
+    {
+      "id": "a9",
+      "contactId": "c23",
+      "workspaceId": "harbor",
+      "patientId": "p3",
+      "serviceId": "s3",
+      "doctorId": "d3",
+      "startAt": "2026-12-21T09:00:00Z",
+      "crmVerificationStatus": "CONFIRMED",
+      "reservationAuthority": "carodoc"
+    },
+    {
+      "id": "a10",
+      "contactId": "c24",
+      "workspaceId": "harbor",
+      "patientId": "p4",
+      "serviceId": "s1",
+      "doctorId": "d1",
+      "startAt": "2026-12-22T10:00:00Z",
+      "crmVerificationStatus": "CONFIRMED",
+      "reservationAuthority": "amelia"
+    },
+    {
+      "id": "a11",
+      "contactId": "c25",
+      "workspaceId": "harbor",
+      "patientId": "p5",
+      "serviceId": "s2",
+      "doctorId": "d2",
+      "startAt": "2026-12-18T11:00:00Z",
+      "crmVerificationStatus": "CONFIRMED",
+      "reservationAuthority": "carodoc"
+    },
+    {
+      "id": "a12",
+      "contactId": "c26",
+      "workspaceId": "harbor",
+      "patientId": "p6",
+      "serviceId": "s3",
+      "doctorId": "d3",
+      "startAt": "2026-12-19T12:00:00Z",
+      "crmVerificationStatus": "CONFIRMED",
+      "reservationAuthority": "amelia"
+    },
+    {
+      "id": "a13",
+      "contactId": "c27",
+      "workspaceId": "harbor",
+      "patientId": "p7",
+      "serviceId": "s1",
+      "doctorId": "d1",
+      "startAt": "2026-12-20T13:00:00Z",
+      "crmVerificationStatus": "ATTENDED",
+      "reservationAuthority": "carodoc"
+    },
+    {
+      "id": "a14",
+      "contactId": "c28",
+      "workspaceId": "harbor",
+      "patientId": "p8",
+      "serviceId": "s2",
+      "doctorId": "d2",
+      "startAt": "2026-12-21T14:00:00Z",
+      "crmVerificationStatus": "ATTENDED",
+      "reservationAuthority": "amelia"
+    },
+    {
+      "id": "a15",
+      "contactId": "c29",
+      "workspaceId": "harbor",
+      "patientId": "p9",
+      "serviceId": "s3",
+      "doctorId": "d3",
+      "startAt": "2026-12-22T15:00:00Z",
+      "crmVerificationStatus": "ATTENDED",
+      "reservationAuthority": "carodoc"
+    },
+    {
+      "id": "a16",
+      "contactId": "c30",
+      "workspaceId": "harbor",
+      "patientId": "p10",
+      "serviceId": "s1",
+      "doctorId": "d1",
+      "startAt": "2026-12-18T16:00:00Z",
+      "crmVerificationStatus": "ATTENDED",
+      "reservationAuthority": "amelia"
+    },
+    {
+      "id": "a17",
+      "contactId": "c31",
+      "workspaceId": "harbor",
+      "patientId": "p11",
+      "serviceId": "s2",
+      "doctorId": "d2",
+      "startAt": "2026-12-19T09:00:00Z",
+      "crmVerificationStatus": "CONFIRMED",
+      "reservationAuthority": "carodoc"
+    },
+    {
+      "id": "a18",
+      "contactId": "c32",
+      "workspaceId": "harbor",
+      "patientId": "p12",
+      "serviceId": "s3",
+      "doctorId": "d3",
+      "startAt": "2026-12-20T10:00:00Z",
+      "crmVerificationStatus": "CONFIRMED",
+      "reservationAuthority": "amelia"
+    },
+    {
+      "id": "a19",
+      "contactId": "c33",
+      "workspaceId": "harbor",
+      "patientId": "p13",
+      "serviceId": "s1",
+      "doctorId": "d1",
+      "startAt": "2026-12-21T11:00:00Z",
+      "crmVerificationStatus": "CONFIRMED",
+      "reservationAuthority": "carodoc"
+    },
+    {
+      "id": "a20",
+      "contactId": "c34",
+      "workspaceId": "harbor",
+      "patientId": "p14",
+      "serviceId": "s2",
+      "doctorId": "d2",
+      "startAt": "2026-12-22T12:00:00Z",
+      "crmVerificationStatus": "CONFIRMED",
+      "reservationAuthority": "amelia"
+    },
+    {
+      "id": "a21",
+      "contactId": "c35",
+      "workspaceId": "harbor",
+      "patientId": "p15",
+      "serviceId": "s3",
+      "doctorId": "d3",
+      "startAt": "2026-12-18T13:00:00Z",
+      "crmVerificationStatus": "CONFIRMED",
+      "reservationAuthority": "carodoc"
+    },
+    {
+      "id": "a22",
+      "contactId": "c36",
+      "workspaceId": "harbor",
+      "patientId": "p16",
+      "serviceId": "s1",
+      "doctorId": "d1",
+      "startAt": "2026-12-19T14:00:00Z",
+      "crmVerificationStatus": "CONFIRMED",
+      "reservationAuthority": "amelia"
+    }
+  ],
+  "services": [
+    {
+      "id": "s1",
+      "name": "Consultation"
+    },
+    {
+      "id": "s2",
+      "name": "Routine visit"
+    },
+    {
+      "id": "s3",
+      "name": "Assessment"
+    }
+  ],
+  "doctors": [
+    {
+      "id": "d1",
+      "name": "Dr. Ellis"
+    },
+    {
+      "id": "d2",
+      "name": "Dr. Quinn"
+    },
+    {
+      "id": "d3",
+      "name": "Dr. Blake"
+    }
+  ],
+  "followUps": [
+    {
+      "id": "f1",
+      "leadId": "l1",
+      "contactId": "c1",
+      "workspaceId": "harbor",
+      "status": "PENDING",
+      "dueAt": "2026-12-18",
+      "title": "Follow up on enquiry"
+    },
+    {
+      "id": "f2",
+      "leadId": "l2",
+      "contactId": "c2",
+      "workspaceId": "harbor",
+      "status": "PENDING",
+      "dueAt": "2026-12-18",
+      "title": "Follow up on enquiry"
+    },
+    {
+      "id": "f3",
+      "leadId": "l3",
+      "contactId": "c3",
+      "workspaceId": "harbor",
+      "status": "PENDING",
+      "dueAt": "2026-12-18",
+      "title": "Follow up on enquiry"
+    },
+    {
+      "id": "f4",
+      "leadId": "l4",
+      "contactId": "c4",
+      "workspaceId": "harbor",
+      "status": "PENDING",
+      "dueAt": "2026-12-18",
+      "title": "Follow up on enquiry"
+    },
+    {
+      "id": "f5",
+      "leadId": "l5",
+      "contactId": "c5",
+      "workspaceId": "harbor",
+      "status": "PENDING",
+      "dueAt": "2026-12-18",
+      "title": "Follow up on enquiry"
+    },
+    {
+      "id": "f6",
+      "leadId": "l6",
+      "contactId": "c6",
+      "workspaceId": "harbor",
+      "status": "PENDING",
+      "dueAt": "2026-12-18",
+      "title": "Follow up on enquiry"
+    },
+    {
+      "id": "f7",
+      "leadId": "l7",
+      "contactId": "c7",
+      "workspaceId": "harbor",
+      "status": "PENDING",
+      "dueAt": "2026-12-18",
+      "title": "Follow up on enquiry"
+    },
+    {
+      "id": "f8",
+      "leadId": "l8",
+      "contactId": "c8",
+      "workspaceId": "harbor",
+      "status": "PENDING",
+      "dueAt": "2026-12-18",
+      "title": "Follow up on enquiry"
+    },
+    {
+      "id": "f9",
+      "leadId": "l9",
+      "contactId": "c9",
+      "workspaceId": "harbor",
+      "status": "PENDING",
+      "dueAt": "2026-12-18",
+      "title": "Follow up on enquiry"
+    }
+  ]
+}
